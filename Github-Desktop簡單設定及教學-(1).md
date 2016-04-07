@@ -28,7 +28,7 @@
 
 <img width="549" alt="2016-04-06 23 38 00" src="https://cloud.githubusercontent.com/assets/17448407/14337047/e9f2b696-fc9c-11e5-9ebb-78d6b2259309.png">
 <img width="520" alt="2016-04-07 10 34 42" src="https://cloud.githubusercontent.com/assets/17448407/14338814/69d1299c-fcac-11e5-88e4-7373b2ca31b7.png"><br>
-會自動產生你於Github所設定的資訊<br>
+會自動產生你於Github所設定的資訊 (這個很重要喔！有了這個才能了解什麼在何時修改了什麼，並且要怎麼聯絡這個人)<br>
 > command-line tools就是我剛剛建議安裝的Git工具喔！ (如果還沒安裝點一下就好啦！)
 
 <img width="543" alt="2016-04-07 10 35 22" src="https://cloud.githubusercontent.com/assets/17448407/14338812/69cfdde4-fcac-11e5-9d31-c04be7c43fee.png">
