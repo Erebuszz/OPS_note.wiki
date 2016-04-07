@@ -11,7 +11,8 @@
 
 > 建議另外再載[Git](https://git-scm.com/downloads)，尤其是使用linux的人一定要載喔！<br>
 > Git為終端機(Terminal)的工具程式 (全指令操作)<br>
-> 安裝方式相當簡單，一直下一步就是了＠＠，安裝完後不會有任何應用程式的logo出現<br>
+> 安裝方式相當簡單，一直下一步就是了＠＠，安裝完後不會有任何應用程式的logo出現 (Linux, Mac OSx)<br>
+>> Windows我還沒測試過，但應該會有一個叫git shell的應用程式打開後能如同於Linux終端機中一般操作<br>
 >> 雖然如今圖形化介面已經做得非常好了！但有些功能還是非用指令操作不可
 
 <img width="198" alt="2016-04-07 10 34 11" src="https://cloud.githubusercontent.com/assets/17448407/14338813/69d04ee6-fcac-11e5-9947-35175291a723.png">
