@@ -30,6 +30,7 @@
 * 將本地端數據庫的修改歷史共享到遠程數據庫
 
 
-參考資料：<br>
+Git參考資料：<br>
 [Git達人教你搞懂GitHub基礎觀念](http://www.ithome.com.tw/news/95283)<br>
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/)<br>
+[Code School - Try Git](https://try.github.io/levels/1/challenges)<br>
