@@ -43,3 +43,9 @@
 這就進入我們的主要操作介面嘍～～～<br>
 Github很貼心做了簡易的教學，先試著跟著做一遍吧！<br>
 [[下一篇| Github Desktop簡單設定及教學 (2)]]我們會進入更詳細的操作教學
+
+Git參考資料：<br>
+[Git達人教你搞懂GitHub基礎觀念](http://www.ithome.com.tw/news/95283)<br>
+[連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/)<br>
+[Code School - Try Git](https://try.github.io/levels/1/challenges/1)<br>
+[Git-it Guide](http://jlord.us/git-it/index-zhtw.html)<br>
