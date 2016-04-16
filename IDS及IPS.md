@@ -1,0 +1,24 @@
+引用自：[今天聽的演講"入侵偵測防禦系統"](http://kewang.pixnet.net/blog/post/3021603-今天聽的演講%22入侵偵測防禦系統%22)<br>
+## 入侵偵測系統(Intrusion Detection System, IDS)
+* 透過[sniffering](#sniffer)，也就是以第三者的角度來擷取網路封包，然後再利用分析軟體分析這些封包是否有害，進而丟出TCP Reset的封包給攻擊者(attacker)以及受害者(victim)，告知連線中斷<br>
+![IDS](http://pic.pimg.tw/kewang/normal_1172737832.png)
+* Monitor => Log => Alert => 送TCP Reset給attacker和victim => 送訊息給防火牆，要求更改IP rules
+
+## 入侵防禦系統(Intrusion Prevention System, IPS)
+* 直接將IPS擺在attacker以及victim的中間，不像IDS是用sniffering，IPS用的就是屬於in line的方式，所有的網路封包一定要經過IPS才能送到目的端<br>
+![IPS](http://pic.pimg.tw/kewang/1172737833.png)
+* Monitor => Log => Alert => Block
+
+
+
+
+
+
+
+
+
+
+<a name="sniffer"></a>
+封包擷取方法 – Sniffer
+
+乙太網路中是基於廣播方式傳送資料的，也就是說，所有的實體信號都要經過我的機器，網卡可以置於一種模式叫混雜模式（promiscuous），在這種模式下工作的網卡能夠接收到一切通過它的資料，而不管實際上資料的目的位址是不是他。這實際上就是我們 Sniffer 工作的基本原理讓網卡接收一切他所能接收的資料。
