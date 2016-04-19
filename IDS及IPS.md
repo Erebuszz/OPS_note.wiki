@@ -13,13 +13,14 @@
 ## 入侵防禦系統(Intrusion Prevention System, IPS)
 * 直接將 IPS 擺在 attacker 以及 victim 的中間，不像 IDS 是用 sniffering ，IPS 用的就是屬於 in line 的方式，所有的網路封包一定要經過  IPS 才能送到目的端<br>
 ![IPS](http://pic.pimg.tw/kewang/1172737833.png)
-* Monitor => Log => Alert => Block
+* Monitor => Log => Alert => Block<br>
+* 特性：<br>
 
-
-
-
-
-
+> 1. deep packet inspection深層檢測，也就是可以檢查OSI的2至7層
+> 2. inline mode，直接將IPS擺在attacker及victim的中間
+> 3. real-time detection即時偵測
+> 4. proactive prevention主動預防
+> 5. wire-line speed線速，幾乎沒有什麼延遲時間
 
 
 
