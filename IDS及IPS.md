@@ -19,7 +19,7 @@
  1. **Host-Based Monitors<br>**
   由系統內部的程序(process)、 稽核(audit)資料、 日誌檔(logs)收集偵測的數據
  2. **Network-Based Monitors<br>**
-  由網路封包(packets)
+  由 TCP / IP 網路封包(packets)的傳輸模式
 
 * 分析類型：<br>
 
