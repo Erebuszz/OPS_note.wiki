@@ -3,12 +3,14 @@
 
 # ㄒㄉㄒ （SDR）
 > 首先，標題是「相異代表系統（system of distinct representatives）」的縮寫。那為什麼標題要長這麼怪呢？因為筆者想要標新立異，但只是顯得自己很可悲而已。<br>
-> 有一半的人會聽不懂的說法是：對於集合序列 S<sub>1</sub>, S<sub>2</sub>, …, S<sub>n</sub> 存在序列 x<sub>1</sub>, x<sub>2</sub>, …, x<sub>n</sub> 使得 x<sub>i</sub>∈S<sub>i</sub> for i = 1,2,…,n 且 x<sub>i</sub> 皆相異<br>
+> 有一半的人會聽不懂的說法是：對於集合序列 S<sub>1</sub>, S<sub>2</sub>, …, S<sub>n</sub> 存在序列 x<sub>1</sub>, x<sub>2</sub>, …, x<sub>n</sub> 使得 x<sub>i</sub>∈S<sub>i</sub> for i = 1,2,…,n 且 x<sub>i</sub> 皆相異。<br>
+![](https://cloud.githubusercontent.com/assets/18575008/15632034/f1922bae-25b7-11e6-9e41-56c9ef33cb8e.png)<br>
 > 有一半的人會聽得懂的說法是：有很多不同編號的箱子，每個箱子裡都有很多球，球的顏色有很多種，每個箱子裡的球都有可能有相同的顏色，例如：一號箱有紅球，七號箱也有紅球。而現在從每個箱子拿一顆球出來，則可以每顆球的顏色都不相同。<br>
+![](https://cloud.githubusercontent.com/assets/18575008/15632081/e4ac2cbc-25b9-11e6-853f-3b64b15eec45.png)<br>
 > 在相異代表系統中我們還會說到「Hall定理」，說真的，筆者我實在是懶得說定義，所以就直接解釋一下，以上面箱子和球的例子來說，所謂的Hall定理就是，把所有球從箱子倒出來，統計到總共有 n 個顏色，那「從每個箱子拿一顆球出來，可以每顆球的顏色都不相同」若且唯若「n 大於等於箱子的個數」。<br>(什麼是「若且唯若(if and only if)」，舉個例子：「A 若且唯若 B」代表 A 成立則 B 也成立 而且 B 成立則 A 也成立。)
 
 # 雙分圖 (Bipartite Graph)
-![](https://cloud.githubusercontent.com/assets/18575008/15631946/c96feeca-25b4-11e6-892b-a96aa67a44bb.png)
+> ![](https://cloud.githubusercontent.com/assets/18575008/15631946/c96feeca-25b4-11e6-892b-a96aa67a44bb.png)<br>
 > 先看看上面的圖，你會發現所有的線都是從 S<sub>1</sub> 集合中的點連到 S<sub>2</sub> 集合中的點，集合裡的點不會相連，例如：A 不會連到 B 或 C 或 D 或 E，1 也不會連到 2 或 3 或 4 或 5。這就是所謂的雙分圖。<br>
 > 從圖中可以很清楚的看出「配對」，每一條線就是一個配對。
 
